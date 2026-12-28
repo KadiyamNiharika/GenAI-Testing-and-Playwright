@@ -6,7 +6,6 @@ print("\nNumbers:", end=" ")
 for i in range(1, 11):
     print(i, end=" ")
 
-
 # 2. Count PASS Results
 
 results_set = {"PASS", "FAIL", "PASS"}
